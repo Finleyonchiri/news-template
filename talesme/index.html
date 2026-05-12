@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tales — Stories That Move the World</title>
+  <meta name="description" content="Tales is your premier destination for breaking news, deep analysis, and stories that matter. By Finley Nyabuga." />
+  <meta property="og:title" content="Tales — Stories That Move the World" />
+  <meta property="og:description" content="Independent journalism for an interconnected world. Fearless, fair, fiercely curious. By Finley Nyabuga." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://talesme.top" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@talesmetop" />
+  <meta name="theme-color" content="#1a1714" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-bar">
+  <span class="ticker-label">BREAKING</span>
+  <div class="ticker-track">
+    <div class="ticker-inner">
+      <span>Global Climate Summit reaches landmark deal on carbon emissions &nbsp;•&nbsp; Tech giants face new antitrust scrutiny in Brussels &nbsp;•&nbsp; East Africa economic bloc announces new trade framework &nbsp;•&nbsp; Scientists unveil breakthrough in malaria vaccine trials &nbsp;•&nbsp; Kenya leads Africa in renewable energy adoption &nbsp;•&nbsp; Global Climate Summit reaches landmark deal on carbon emissions &nbsp;•&nbsp; Tech giants face new antitrust scrutiny in Brussels &nbsp;•&nbsp;</span>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-top">
+    <div class="header-meta">
+      <span id="live-date"></span>
+      <span class="dot">·</span>
+      <span>talesme.top</span>
+    </div>
+    <div class="masthead">
+      <a href="index.html" class="logo-link">
+        <span class="logo-tales">Tales</span>
+        <span class="logo-tagline">by Finley Nyabuga</span>
+      </a>
+    </div>
+    <div class="header-actions">
+      <button class="btn-search" onclick="toggleSearch()" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="pages/subscribe.html" class="btn-subscribe">Subscribe</a>
+      <button class="btn-menu" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="main-nav">
+    <a href="index.html" class="nav-item active">Home</a>
+    <a href="pages/world.html" class="nav-item">World</a>
+    <a href="pages/politics.html" class="nav-item">Politics</a>
+    <a href="pages/technology.html" class="nav-item">Technology</a>
+    <a href="pages/business.html" class="nav-item">Business</a>
+    <a href="pages/science.html" class="nav-item">Science</a>
+    <a href="pages/culture.html" class="nav-item">Culture</a>
+    <a href="pages/opinion.html" class="nav-item">Opinion</a>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" onclick="toggleMenu()">✕</button>
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="pages/world.html">World</a>
+      <a href="pages/politics.html">Politics</a>
+      <a href="pages/technology.html">Technology</a>
+      <a href="pages/business.html">Business</a>
+      <a href="pages/science.html">Science</a>
+      <a href="pages/culture.html">Culture</a>
+      <a href="pages/opinion.html">Opinion</a>
+      <a href="pages/subscribe.html">Subscribe</a>
+    </nav>
+    <div class="mobile-footer-info">talesme.top &nbsp;·&nbsp; © Finley Nyabuga</div>
+  </div>
+
+  <!-- Search bar -->
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search stories, topics, writers…" id="searchInput" />
+    <button onclick="doSearch()">Search</button>
+    <button onclick="toggleSearch()" class="search-close">✕</button>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<main class="main-content">
+  <section class="hero-section">
+    <div class="hero-grid">
+
+      <!-- LEAD STORY -->
+      <article class="hero-lead" onclick="goToArticle('climate-summit')">
+        <div class="hero-image-wrap">
+          <div class="hero-img hero-img-1"></div>
+          <span class="category-badge badge-world">World</span>
+        </div>
+        <div class="hero-body">
+          <div class="story-meta"><span>By Amara Osei</span><span>·</span><span>2 hours ago</span></div>
+          <h1 class="hero-headline">World Leaders Seal Historic Climate Pact, Pledging Net-Zero by 2040</h1>
+          <p class="hero-excerpt">After three gruelling weeks of negotiations, delegates from 197 nations have signed a landmark agreement that fundamentally reshapes how humanity will power itself in the coming decades.</p>
+          <span class="read-more">Read Full Story →</span>
+        </div>
+      </article>
+
+      <!-- SECONDARY STORIES -->
+      <div class="hero-secondary">
+        <article class="story-card card-sm" onclick="goToArticle('africa-tech')">
+          <div class="card-img card-img-2"></div>
+          <div class="card-body">
+            <span class="category-badge badge-tech">Technology</span>
+            <h2>Africa's Startup Boom Reshapes the Global Tech Narrative</h2>
+            <p class="card-excerpt">Nairobi, Lagos, and Cape Town are quietly becoming the world's most exciting innovation corridors.</p>
+            <div class="card-meta"><span>4 hours ago</span></div>
+          </div>
+        </article>
+
+        <article class="story-card card-sm" onclick="goToArticle('ai-regulation')">
+          <div class="card-img card-img-3"></div>
+          <div class="card-body">
+            <span class="category-badge badge-politics">Politics</span>
+            <h2>The Global Race to Regulate Artificial Intelligence Before It's Too Late</h2>
+            <p class="card-excerpt">Governments worldwide are scrambling to build legal frameworks around AI — but are they moving fast enough?</p>
+            <div class="card-meta"><span>6 hours ago</span></div>
+          </div>
+        </article>
+      </div>
+
+      <!-- TERTIARY TRIO -->
+      <div class="hero-tertiary">
+        <article class="story-card card-xs" onclick="goToArticle('markets')">
+          <div class="card-img card-img-4"></div>
+          <div class="card-body">
+            <span class="category-badge badge-biz">Business</span>
+            <h3>Markets Surge on Fed Rate Pause Signal</h3>
+            <div class="card-meta"><span>8 hrs ago</span></div>
+          </div>
+        </article>
+        <article class="story-card card-xs" onclick="goToArticle('malaria')">
+          <div class="card-img card-img-5"></div>
+          <div class="card-body">
+            <span class="category-badge badge-science">Science</span>
+            <h3>Malaria Vaccine Trials Show 94% Efficacy in Children</h3>
+            <div class="card-meta"><span>10 hrs ago</span></div>
+          </div>
+        </article>
+        <article class="story-card card-xs" onclick="goToArticle('space')">
+          <div class="card-img card-img-6"></div>
+          <div class="card-body">
+            <span class="category-badge badge-science">Science</span>
+            <h3>NASA Confirms Signs of Ancient Water on Mars Surface</h3>
+            <div class="card-meta"><span>12 hrs ago</span></div>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="section-divider">
+    <span>Latest Stories</span>
+  </div>
+
+  <!-- LATEST STORIES GRID -->
+  <section class="latest-section">
+    <div class="latest-grid">
+
+      <div class="latest-main">
+        <!-- FEATURED OPINION -->
+        <div class="opinion-strip">
+          <span class="opinion-label">OPINION</span>
+          <p class="opinion-text">"The world does not lack stories. It lacks people brave enough to tell them."</p>
+          <span class="opinion-author">— Finley Nyabuga, Founder</span>
+        </div>
+
+        <!-- STORY LIST -->
+        <div class="story-list">
+          <article class="list-story" onclick="goToArticle('ukraine')">
+            <div class="list-img list-img-1"></div>
+            <div class="list-body">
+              <span class="category-badge badge-world">World</span>
+              <h3>Ukraine Counteroffensive Stalls as Winter Sets In Across the Eastern Front</h3>
+              <p>Military analysts say the coming months will be critical for both sides as supply chains stretch thin.</p>
+              <div class="list-meta"><span>James Kariuki</span><span>·</span><span>Yesterday</span><span>·</span><span>5 min read</span></div>
+            </div>
+          </article>
+
+          <article class="list-story" onclick="goToArticle('crypto')">
+            <div class="list-img list-img-2"></div>
+            <div class="list-body">
+              <span class="category-badge badge-biz">Business</span>
+              <h3>Bitcoin Breaks $120K: What's Driving the New Crypto Bull Run?</h3>
+              <p>A combination of institutional adoption and macroeconomic uncertainty is fuelling the latest surge in digital assets.</p>
+              <div class="list-meta"><span>Priya Desai</span><span>·</span><span>2 days ago</span><span>·</span><span>7 min read</span></div>
+            </div>
+          </article>
+
+          <article class="list-story" onclick="goToArticle('mental-health')">
+            <div class="list-img list-img-3"></div>
+            <div class="list-body">
+              <span class="category-badge badge-culture">Culture</span>
+              <h3>The Quiet Crisis: Why Gen Z Is Reimagining Mental Health From the Ground Up</h3>
+              <p>A generation that grew up on social media is now building entirely new approaches to emotional wellbeing.</p>
+              <div class="list-meta"><span>Sade Abioye</span><span>·</span><span>3 days ago</span><span>·</span><span>9 min read</span></div>
+            </div>
+          </article>
+
+          <article class="list-story" onclick="goToArticle('kenya-economy')">
+            <div class="list-img list-img-4"></div>
+            <div class="list-body">
+              <span class="category-badge badge-biz">Business</span>
+              <h3>Kenya's Economy Grows 6.8% as Infrastructure Push Bears Fruit</h3>
+              <p>The country's GDP growth outpaces projections as logistics, fintech, and agriculture sectors lead the way.</p>
+              <div class="list-meta"><span>Wanjiru Mwangi</span><span>·</span><span>4 days ago</span><span>·</span><span>4 min read</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="latest-sidebar">
+        <!-- Most Read -->
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Most Read Today</h4>
+          <ol class="most-read">
+            <li onclick="goToArticle('climate-summit')"><span class="mr-num">01</span><span>Historic Climate Pact Sealed at Global Summit</span></li>
+            <li onclick="goToArticle('africa-tech')"><span class="mr-num">02</span><span>Africa's Startup Boom Reshapes Tech</span></li>
+            <li onclick="goToArticle('malaria')"><span class="mr-num">03</span><span>Malaria Vaccine Trials Show 94% Efficacy</span></li>
+            <li onclick="goToArticle('crypto')"><span class="mr-num">04</span><span>Bitcoin Breaks $120K in New Bull Run</span></li>
+            <li onclick="goToArticle('ai-regulation')"><span class="mr-num">05</span><span>The Global Race to Regulate AI</span></li>
+          </ol>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="sidebar-widget newsletter-widget">
+          <div class="newsletter-icon">✉</div>
+          <h4>The Tales Daily</h4>
+          <p>Smart briefings delivered every morning. No noise, just signal.</p>
+          <input type="email" placeholder="your@email.com" class="nl-input" />
+          <button class="nl-btn" onclick="subscribeNewsletter()">Get the Briefing</button>
+        </div>
+
+        <!-- Topics -->
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Explore Topics</h4>
+          <div class="topic-tags">
+            <span class="tag">Climate</span>
+            <span class="tag">AI</span>
+            <span class="tag">Africa</span>
+            <span class="tag">Finance</span>
+            <span class="tag">Health</span>
+            <span class="tag">Space</span>
+            <span class="tag">Politics</span>
+            <span class="tag">Culture</span>
+            <span class="tag">Sport</span>
+            <span class="tag">Food</span>
+          </div>
+        </div>
+
+        <!-- About -->
+        <div class="sidebar-widget about-widget">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='30' fill='%23c8a96e'/%3E%3Ctext x='30' y='37' text-anchor='middle' font-family='serif' font-size='22' fill='white'%3EFN%3C/text%3E%3C/svg%3E" alt="Finley Nyabuga" class="about-avatar" />
+          <h4>Finley Nyabuga</h4>
+          <p>Founder &amp; Editor-in-Chief of Tales. Journalist, storyteller, and advocate for fearless reporting.</p>
+          <a href="pages/about.html" class="about-link">About Tales →</a>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- CATEGORY SPOTLIGHTS -->
+  <div class="section-divider"><span>In Depth</span></div>
+
+  <section class="spotlight-section">
+    <!-- Technology Spotlight -->
+    <div class="spotlight-block">
+      <div class="spotlight-header">
+        <h3>Technology</h3>
+        <a href="pages/technology.html" class="see-all">See All →</a>
+      </div>
+      <div class="spotlight-grid">
+        <article class="spot-card spot-card-lg" onclick="goToArticle('quantum')">
+          <div class="spot-img spot-img-q"></div>
+          <span class="category-badge badge-tech">Technology</span>
+          <h4>Quantum Computing Hits Commercial Milestone as IBM Unveils 2000-Qubit Chip</h4>
+          <p>The latest processor brings previously theoretical capabilities into practical reach for enterprises.</p>
+          <div class="spot-meta">Marcus Otieno · 1 week ago</div>
+        </article>
+        <div class="spot-list">
+          <article class="spot-mini" onclick="goToArticle('ev')">
+            <div class="spot-mini-img spot-img-ev"></div>
+            <div>
+              <h5>Electric Vehicles Outsell Gas Cars in Europe for the First Time</h5>
+              <span>3 days ago</span>
+            </div>
+          </article>
+          <article class="spot-mini" onclick="goToArticle('robot')">
+            <div class="spot-mini-img spot-img-rb"></div>
+            <div>
+              <h5>Humanoid Robots Enter Warehouses as Labour Costs Soar</h5>
+              <span>5 days ago</span>
+            </div>
+          </article>
+          <article class="spot-mini" onclick="goToArticle('privacy')">
+            <div class="spot-mini-img spot-img-pr"></div>
+            <div>
+              <h5>New Data Privacy Law Shakes Up Silicon Valley's Business Model</h5>
+              <span>1 week ago</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- Culture Spotlight -->
+    <div class="spotlight-block">
+      <div class="spotlight-header">
+        <h3>Culture</h3>
+        <a href="pages/culture.html" class="see-all">See All →</a>
+      </div>
+      <div class="spotlight-grid">
+        <article class="spot-card spot-card-lg" onclick="goToArticle('afrobeats')">
+          <div class="spot-img spot-img-af"></div>
+          <span class="category-badge badge-culture">Culture</span>
+          <h4>Afrobeats Goes Stratospheric: How African Music Became the World's Sound</h4>
+          <p>From Lagos clubs to Grammy stages, a cultural revolution is reshaping the global music industry.</p>
+          <div class="spot-meta">Adaeze Nwosu · 2 days ago</div>
+        </article>
+        <div class="spot-list">
+          <article class="spot-mini" onclick="goToArticle('book')">
+            <div class="spot-mini-img spot-img-bk"></div>
+            <div>
+              <h5>The Books Shaping How We Think About the Future of Work</h5>
+              <span>4 days ago</span>
+            </div>
+          </article>
+          <article class="spot-mini" onclick="goToArticle('film')">
+            <div class="spot-mini-img spot-img-fl"></div>
+            <div>
+              <h5>African Cinema Sweeps Cannes with Unprecedented Five Prizes</h5>
+              <span>6 days ago</span>
+            </div>
+          </article>
+          <article class="spot-mini" onclick="goToArticle('fashion')">
+            <div class="spot-mini-img spot-img-fs"></div>
+            <div>
+              <h5>Slow Fashion's Rise: Why Young Consumers Are Buying Less, Better</h5>
+              <span>1 week ago</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE BANNER -->
+  <section class="quote-banner">
+    <div class="qb-inner">
+      <div class="qb-mark">"</div>
+      <blockquote>Journalism is printing what someone else does not want printed. Everything else is public relations.</blockquote>
+      <cite>— George Orwell</cite>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Tales</div>
+      <p>Independent journalism for an interconnected world. Fearless, fair, and fiercely curious.</p>
+      <p class="footer-copy">© 2025 Tales · talesme.top · Founded by Finley Nyabuga</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Sections</h5>
+        <a href="pages/world.html">World</a>
+        <a href="pages/politics.html">Politics</a>
+        <a href="pages/technology.html">Technology</a>
+        <a href="pages/business.html">Business</a>
+        <a href="pages/science.html">Science</a>
+        <a href="pages/culture.html">Culture</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="pages/about.html">About</a>
+        <a href="pages/team.html">Our Team</a>
+        <a href="pages/subscribe.html">Subscribe</a>
+        <a href="pages/advertise.html">Advertise</a>
+        <a href="pages/contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+        <a href="#">Editorial Standards</a>
+      </div>
+    </div>
+    <div class="footer-social">
+      <h5>Follow Tales</h5>
+      <div class="social-links">
+        <a href="#" class="social-btn">𝕏</a>
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">▶</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

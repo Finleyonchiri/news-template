@@ -1,0 +1,41 @@
+/* Font control */
+.font-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  margin-bottom: 28px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.fc-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-right: 4px;
+}
+.font-control button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--ink-soft);
+  cursor: pointer;
+  background: none;
+  transition: all var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.font-control button:nth-child(2) { font-size: 0.8rem; }
+.font-control button:nth-child(3) { font-size: 1rem; }
+.font-control button:nth-child(4) { font-size: 1.15rem; }
+.font-control button:hover, .font-control button.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}

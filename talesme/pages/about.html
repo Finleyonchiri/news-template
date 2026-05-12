@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Tales — Independent Journalism by Finley Nyabuga</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .about-main { max-width: 860px; margin: 0 auto; padding: 64px 28px 80px; }
+    .about-hero { text-align: center; margin-bottom: 72px; }
+    .about-logo { font-family: var(--font-serif); font-size: 5rem; font-weight: 900; letter-spacing: -0.03em; color: var(--ink); line-height: 1; margin-bottom: 16px; }
+    .about-logo::first-letter { color: var(--gold); }
+    .about-hero p { font-size: 1.2rem; color: var(--ink-soft); line-height: 1.65; max-width: 600px; margin: 0 auto; }
+    .about-section { margin-bottom: 56px; }
+    .about-section h2 { font-family: var(--font-serif); font-size: 1.9rem; font-weight: 900; margin-bottom: 18px; border-bottom: 2px solid var(--gold); padding-bottom: 12px; }
+    .about-section p { font-size: 1.03rem; line-height: 1.78; color: var(--ink-soft); margin-bottom: 18px; }
+    .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 8px; }
+    .value-card { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--gold); padding: 24px; border-radius: var(--radius); }
+    .value-icon { font-size: 2rem; margin-bottom: 10px; }
+    .value-card h4 { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+    .value-card p { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.6; margin-bottom: 0; }
+    .founder-card { display: flex; gap: 32px; align-items: flex-start; background: var(--cream); border: 1px solid var(--line); border-radius: 8px; padding: 36px; }
+    .founder-avatar { width: 100px; height: 100px; border-radius: 50%; background: var(--gold-pale); display: flex; align-items: center; justify-content: center; font-family: var(--font-serif); font-weight: 900; font-size: 2rem; color: var(--gold-dark); border: 3px solid var(--gold); flex-shrink: 0; }
+    .founder-info h3 { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 900; margin-bottom: 4px; }
+    .founder-info .founder-title { font-size: 0.82rem; font-weight: 600; color: var(--gold-dark); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px; }
+    .founder-info p { font-size: 0.95rem; color: var(--ink-soft); line-height: 1.65; }
+    @media (max-width: 640px) {
+      .values-grid { grid-template-columns: 1fr; }
+      .founder-card { flex-direction: column; }
+      .about-logo { font-size: 3.5rem; }
+    }
+  </style>
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+<header class="site-header">
+  <div class="header-top">
+    <div class="header-meta"><span id="live-date"></span><span class="dot">·</span><span>talesme.top</span></div>
+    <div class="masthead"><a href="../index.html" class="logo-link"><span class="logo-tales">Tales</span><span class="logo-tagline">by Finley Nyabuga</span></a></div>
+    <div class="header-actions">
+      <a href="subscribe.html" class="btn-subscribe">Subscribe</a>
+      <button class="btn-menu" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="../index.html" class="nav-item">Home</a>
+    <a href="world.html" class="nav-item">World</a>
+    <a href="politics.html" class="nav-item">Politics</a>
+    <a href="technology.html" class="nav-item">Technology</a>
+    <a href="business.html" class="nav-item">Business</a>
+    <a href="science.html" class="nav-item">Science</a>
+    <a href="culture.html" class="nav-item">Culture</a>
+    <a href="opinion.html" class="nav-item">Opinion</a>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" onclick="toggleMenu()">✕</button>
+    <nav class="mobile-nav">
+      <a href="../index.html">Home</a><a href="world.html">World</a><a href="subscribe.html">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<main class="about-main">
+  <div class="about-hero">
+    <div class="about-logo">Tales</div>
+    <p>Independent journalism for an interconnected world — fearless, fair, and fiercely curious since day one.</p>
+  </div>
+
+  <div class="about-section">
+    <h2>Our Mission</h2>
+    <p>Tales exists because the world has no shortage of events, but a chronic shortage of meaning. We are a digital news publication committed to the craft of journalism — not the speed of reaction, but the depth of understanding. We report on what matters, explain why it matters, and do so with the rigour and care the public deserves.</p>
+    <p>Founded by Finley Nyabuga and rooted in the belief that great journalism can come from anywhere — and that African voices belong at the centre of global conversations, not the margins — Tales serves readers across the world who demand better from their news.</p>
+  </div>
+
+  <div class="about-section">
+    <h2>Our Values</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">⚖️</div>
+        <h4>Independence</h4>
+        <p>We accept no advertiser influence over our editorial decisions. Our journalism is funded by our readers, not by those we cover.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🔍</div>
+        <h4>Rigour</h4>
+        <p>Every story is verified, every claim is sourced. We would rather be second and right than first and wrong.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🌍</div>
+        <h4>Global Perspective</h4>
+        <p>We believe stories from Africa, Asia, and the Global South deserve the same prominence as those from Western capitals.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-section">
+    <h2>The Founder</h2>
+    <div class="founder-card">
+      <div class="founder-avatar">FN</div>
+      <div class="founder-info">
+        <h3>Finley Nyabuga</h3>
+        <p class="founder-title">Founder &amp; Editor-in-Chief · talesme.top</p>
+        <p>Finley Nyabuga is a journalist, editor, and media entrepreneur with a decade of experience covering politics, technology, and culture across Africa and beyond. He founded Tales with a simple conviction: that independent, reader-funded journalism could be both financially sustainable and genuinely impactful.</p>
+        <p>Under his leadership, Tales has grown into one of East Africa's most-read digital publications, with a global audience drawn to its distinctive blend of rigorous reporting and elegant storytelling.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-section">
+    <h2>Contact &amp; Tips</h2>
+    <p>To reach our newsroom, send tips, or enquire about partnerships, email <strong>editorial@talesme.top</strong>. For subscription support: <strong>support@talesme.top</strong>.</p>
+    <p>If you have information about matters of public interest that you believe we should investigate, we welcome secure, anonymous tips. Details are available on our contact page.</p>
+    <a href="subscribe.html" class="btn-subscribe" style="display:inline-block;margin-top:8px;">Support Tales — Subscribe</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Tales</div>
+      <p>Independent journalism for an interconnected world.</p>
+      <p class="footer-copy">© 2025 Tales · talesme.top · Founded by Finley Nyabuga</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col"><h5>Sections</h5><a href="world.html">World</a><a href="politics.html">Politics</a><a href="technology.html">Technology</a></div>
+      <div class="footer-col"><h5>Company</h5><a href="about.html">About</a><a href="subscribe.html">Subscribe</a><a href="contact.html">Contact</a></div>
+    </div>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

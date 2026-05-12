@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscribe — Tales</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/subscribe.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <div class="header-meta"><span id="live-date"></span><span class="dot">·</span><span>talesme.top</span></div>
+    <div class="masthead"><a href="../index.html" class="logo-link"><span class="logo-tales">Tales</span><span class="logo-tagline">by Finley Nyabuga</span></a></div>
+    <div class="header-actions">
+      <a href="../index.html" class="btn-subscribe">← Back</a>
+      <button class="btn-menu" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="../index.html" class="nav-item">Home</a>
+    <a href="world.html" class="nav-item">World</a>
+    <a href="politics.html" class="nav-item">Politics</a>
+    <a href="technology.html" class="nav-item">Technology</a>
+    <a href="business.html" class="nav-item">Business</a>
+    <a href="science.html" class="nav-item">Science</a>
+    <a href="culture.html" class="nav-item">Culture</a>
+    <a href="opinion.html" class="nav-item">Opinion</a>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" onclick="toggleMenu()">✕</button>
+    <nav class="mobile-nav">
+      <a href="../index.html">Home</a>
+      <a href="world.html">World</a>
+      <a href="politics.html">Politics</a>
+      <a href="technology.html">Technology</a>
+      <a href="business.html">Business</a>
+    </nav>
+  </div>
+</header>
+
+<main class="subscribe-main">
+  <div class="sub-hero">
+    <span class="sub-eyebrow">Join Tales</span>
+    <h1>Stories Worth Reading.<br>Every Single Day.</h1>
+    <p>Independent journalism from talesme.top — sharp, fair, and relentlessly curious. Subscribe and never miss what matters.</p>
+  </div>
+
+  <div class="plans-grid">
+
+    <div class="plan-card plan-free">
+      <div class="plan-badge">Free</div>
+      <h2 class="plan-name">Reader</h2>
+      <div class="plan-price">$0 <span>/ month</span></div>
+      <ul class="plan-features">
+        <li>✓ 5 free articles per month</li>
+        <li>✓ Breaking news alerts</li>
+        <li>✓ Tales Daily newsletter</li>
+        <li>✗ Full archive access</li>
+        <li>✗ Offline reading</li>
+        <li>✗ Ad-free experience</li>
+      </ul>
+      <button class="plan-btn plan-btn-secondary" onclick="signupFree()">Start Reading Free</button>
+    </div>
+
+    <div class="plan-card plan-plus plan-featured">
+      <div class="plan-badge-featured">Most Popular</div>
+      <div class="plan-badge">Digital</div>
+      <h2 class="plan-name">Tales+</h2>
+      <div class="plan-price">$9 <span>/ month</span></div>
+      <p class="plan-annual">or $79/year — save 27%</p>
+      <ul class="plan-features">
+        <li>✓ Unlimited article access</li>
+        <li>✓ Full 10-year archive</li>
+        <li>✓ Ad-free experience</li>
+        <li>✓ Offline reading on mobile</li>
+        <li>✓ Exclusive newsletters</li>
+        <li>✓ Early access to new features</li>
+      </ul>
+      <button class="plan-btn plan-btn-primary" onclick="signup('plus')">Subscribe Now</button>
+    </div>
+
+    <div class="plan-card plan-premium">
+      <div class="plan-badge">All Access</div>
+      <h2 class="plan-name">Tales Premium</h2>
+      <div class="plan-price">$19 <span>/ month</span></div>
+      <p class="plan-annual">or $149/year — save 34%</p>
+      <ul class="plan-features">
+        <li>✓ Everything in Tales+</li>
+        <li>✓ Exclusive in-depth reports</li>
+        <li>✓ Access to live events</li>
+        <li>✓ Direct Q&amp;A with journalists</li>
+        <li>✓ Printed digest (quarterly)</li>
+        <li>✓ Priority customer support</li>
+      </ul>
+      <button class="plan-btn plan-btn-secondary" onclick="signup('premium')">Go Premium</button>
+    </div>
+
+  </div>
+
+  <div class="sub-testimonials">
+    <h3>What our readers say</h3>
+    <div class="testimonials-row">
+      <div class="testimonial">
+        <p>"Tales is the first thing I read every morning. The writing is extraordinary."</p>
+        <span>— Miriam K., Nairobi</span>
+      </div>
+      <div class="testimonial">
+        <p>"Finally, a news site that respects my intelligence and doesn't waste my time."</p>
+        <span>— David O., Lagos</span>
+      </div>
+      <div class="testimonial">
+        <p>"Finley and the team at Tales are doing the kind of journalism the world needs more of."</p>
+        <span>— Sophie B., London</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sub-newsletter">
+    <h3>Not ready to subscribe? Start with the free daily briefing.</h3>
+    <div class="nl-form">
+      <input type="email" placeholder="Enter your email address" class="nl-input" id="subNlInput" />
+      <button class="nl-btn" onclick="freeSignup()">Get the Free Briefing</button>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Tales</div>
+      <p>Independent journalism for an interconnected world.</p>
+      <p class="footer-copy">© 2025 Tales · talesme.top · Founded by Finley Nyabuga</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Subscription Terms</a>
+      </div>
+      <div class="footer-col">
+        <h5>Help</h5>
+        <a href="contact.html">Contact Us</a>
+        <a href="#">FAQ</a>
+        <a href="#">Manage Subscription</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+function signup(plan) {
+  alert(`Tales ${plan.charAt(0).toUpperCase() + plan.slice(1)} subscription — payment integration coming soon!\n\nVisit talesme.top to complete your subscription.`);
+}
+function signupFree() {
+  document.querySelector('.sub-newsletter').scrollIntoView({ behavior: 'smooth' });
+}
+function freeSignup() {
+  const inp = document.getElementById('subNlInput');
+  if (inp.value && inp.value.includes('@')) {
+    inp.value = '';
+    inp.placeholder = '✓ Welcome to Tales Daily!';
+    inp.style.borderColor = 'var(--gold)';
+  } else {
+    inp.style.borderColor = 'var(--rust)';
+  }
+}
+</script>
+</body>
+</html>

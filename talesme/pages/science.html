@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Science — Tales</title>
+  <meta name="description" content="Breakthroughs in medicine, space exploration, climate science, and the natural world." />
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/category.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <div class="header-meta"><span id="live-date"></span><span class="dot">·</span><span>talesme.top</span></div>
+    <div class="masthead"><a href="../index.html" class="logo-link"><span class="logo-tales">Tales</span><span class="logo-tagline">by Finley Nyabuga</span></a></div>
+    <div class="header-actions">
+      <button class="btn-search" onclick="toggleSearch()" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="subscribe.html" class="btn-subscribe">Subscribe</a>
+      <button class="btn-menu" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="../index.html" class="nav-item">Home</a>
+    <a href="world.html" class="nav-item">World</a>
+    <a href="politics.html" class="nav-item">Politics</a>
+    <a href="technology.html" class="nav-item">Technology</a>
+    <a href="business.html" class="nav-item">Business</a>
+    <a href="science.html" class="nav-item active">Science</a>
+    <a href="culture.html" class="nav-item">Culture</a>
+    <a href="opinion.html" class="nav-item">Opinion</a>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" onclick="toggleMenu()">✕</button>
+    <nav class="mobile-nav">
+      <a href="../index.html">Home</a>
+      <a href="world.html">World</a>
+      <a href="politics.html">Politics</a>
+      <a href="technology.html">Technology</a>
+      <a href="business.html">Business</a>
+      <a href="science.html">Science</a>
+      <a href="culture.html">Culture</a>
+      <a href="opinion.html">Opinion</a>
+      <a href="subscribe.html">Subscribe</a>
+    </nav>
+    <div class="mobile-footer-info">talesme.top · © Finley Nyabuga</div>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search stories, topics, writers…" id="searchInput" />
+    <button onclick="doSearch()">Search</button>
+    <button onclick="toggleSearch()" class="search-close">✕</button>
+  </div>
+</header>
+
+<div class="cat-header" style="--cat-color:#0a7abf;">
+  <div class="cat-header-inner">
+    <div class="cat-breadcrumb"><a href="../index.html">Home</a> <span>›</span> <span>Science</span></div>
+    <h1>Science</h1>
+    <p>Breakthroughs in medicine, space exploration, climate science, and the natural world.</p>
+  </div>
+</div>
+
+<main class="cat-main">
+  <section class="cat-top-story">
+    <article class="cat-lead scroll-reveal" onclick="goToArticle('malaria')">
+      <div class="cat-lead-img" style="background:linear-gradient(135deg,#0a7abf,#045a8d)"></div>
+      <div class="cat-lead-body">
+        <span class="category-badge badge-science">Science · Top Story</span>
+        <h2>Malaria Vaccine Shows 94% Efficacy in Children Under Five, Researchers Announce</h2>
+        <p>Scientists publishing in The Lancet report that a new recombinant protein vaccine has delivered unprecedented protection rates in a Phase III trial involving over 18,000 children across six African nations — a potential turning point in a disease that still kills over 600,000 people annually.</p>
+        <div class="list-meta"><span>Dr. Fatou Diallo</span><span>·</span><span>10 hours ago</span><span>·</span><span>9 min read</span></div>
+        <span class="read-more">Read Full Story →</span>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-divider"><span>Latest in Science</span></div>
+
+  <div class="cat-content-grid">
+    <div class="cat-articles">
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('space')">
+        <div class="list-img" style="background:linear-gradient(135deg,#5a1a8a,#2d0e4a)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-science">Science</span>
+          <h3>NASA Confirms Evidence of Ancient Liquid Water Flowing Across the Surface of Mars</h3>
+          <p>New high-resolution imaging from the Perseverance rover has revealed sedimentary formations consistent with prolonged water flow, strengthening the case that Mars once harboured conditions suitable for microbial life.</p>
+          <div class="list-meta"><span>James Kariuki</span><span>·</span><span>Yesterday</span><span>·</span><span>7 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('cancer')">
+        <div class="list-img" style="background:linear-gradient(135deg,#7d1a1a,#4a0d0d)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-science">Science</span>
+          <h3>Personalised mRNA Cancer Therapy Shows 78% Tumour Reduction in Early Trial</h3>
+          <p>Building on the same technology behind COVID-19 vaccines, researchers at the Broad Institute have demonstrated that individually tailored mRNA therapies can dramatically reduce tumour mass in multiple cancer types.</p>
+          <div class="list-meta"><span>Dr. Fatou Diallo</span><span>·</span><span>2 days ago</span><span>·</span><span>8 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('geoeng')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a3a2a,#0d2318)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-science">Science</span>
+          <h3>Scientists Sound Alarm Over Unregulated Solar Geoengineering Experiments</h3>
+          <p>A growing number of private companies and rogue research groups are conducting atmospheric experiments without regulatory oversight, prompting urgent calls for an international governance framework.</p>
+          <div class="list-meta"><span>Amara Osei</span><span>·</span><span>3 days ago</span><span>·</span><span>6 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('ocean')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a4a6b,#0d2340)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-science">Science</span>
+          <h3>Deep Ocean Survey Discovers 5,000 New Species in Pacific Seafloor Expedition</h3>
+          <p>A three-year international research mission has catalogued an astonishing diversity of life in one of Earth's least-explored environments — and found evidence that many species are already under threat from deep-sea mining activity.</p>
+          <div class="list-meta"><span>Sophie Brennan</span><span>·</span><span>5 days ago</span><span>·</span><span>7 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('alzheimer')">
+        <div class="list-img" style="background:linear-gradient(135deg,#6b2c6b,#4a1a4a)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-science">Science</span>
+          <h3>Alzheimer's Blood Test Approved: Early Detection Now Possible 15 Years Before Symptoms</h3>
+          <p>A simple blood biomarker panel can now identify Alzheimer's pathology with 91% accuracy long before cognitive decline begins, opening a new window for preventative treatment.</p>
+          <div class="list-meta"><span>Marcus Otieno</span><span>·</span><span>6 days ago</span><span>·</span><span>6 min read</span></div>
+        </div>
+      </article>
+
+      <div class="load-more-wrap">
+        <button class="load-more-btn" onclick="loadMore()">Load More Stories</button>
+      </div>
+    </div><!-- end cat-articles -->
+
+      <aside class="latest-sidebar">
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Most Read in Science</h4>
+          <ol class="most-read">
+            <li onclick="goToArticle('malaria')"><span class="mr-num">01</span><span>Malaria Vaccine: 94% Efficacy in Children</span></li>
+            <li onclick="goToArticle('space')"><span class="mr-num">02</span><span>NASA Confirms Ancient Water on Mars</span></li>
+            <li onclick="goToArticle('cancer')"><span class="mr-num">03</span><span>mRNA Cancer Therapy Trial Results</span></li>
+            <li onclick="goToArticle('ocean')"><span class="mr-num">04</span><span>5,000 New Species Found in Pacific</span></li>
+            <li onclick="goToArticle('alzheimer')"><span class="mr-num">05</span><span>Alzheimer's Blood Test Approved</span></li>
+          </ol>
+        </div>
+        <div class="sidebar-widget newsletter-widget">
+          <div class="newsletter-icon">✉</div>
+          <h4>The Tales Daily</h4>
+          <p>Smart briefings every morning. No noise, just signal.</p>
+          <input type="email" placeholder="your@email.com" class="nl-input" />
+          <button class="nl-btn" onclick="subscribeNewsletter()">Get the Briefing</button>
+        </div>
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Topics in Science</h4>
+          <div class="topic-tags"><span class="tag">Malaria</span><span class="tag">Mars</span><span class="tag">Cancer</span><span class="tag">Vaccines</span><span class="tag">Space</span><span class="tag">Oceans</span><span class="tag">Geoengineering</span><span class="tag">Alzheimer's</span></div>
+        </div>
+        <div class="sidebar-widget about-widget">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='30' fill='%23c8a96e'/%3E%3Ctext x='30' y='37' text-anchor='middle' font-family='serif' font-size='22' fill='white'%3EFN%3C/text%3E%3C/svg%3E" alt="Finley Nyabuga" class="about-avatar" />
+          <h4>Finley Nyabuga</h4>
+          <p>Founder &amp; Editor-in-Chief of Tales. Journalist and storyteller.</p>
+          <a href="about.html" class="about-link">About Tales →</a>
+        </div>
+      </aside>
+    </div><!-- end cat-content-grid -->
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Tales</div>
+      <p>Independent journalism for an interconnected world. Fearless, fair, and fiercely curious.</p>
+      <p class="footer-copy">© 2025 Tales · talesme.top · Founded by Finley Nyabuga</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Sections</h5>
+        <a href="world.html">World</a>
+        <a href="politics.html">Politics</a>
+        <a href="technology.html">Technology</a>
+        <a href="business.html">Business</a>
+        <a href="science.html">Science</a>
+        <a href="culture.html">Culture</a>
+        <a href="opinion.html">Opinion</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="about.html">About</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-social">
+      <h5>Follow Tales</h5>
+      <div class="social-links">
+        <a href="#" class="social-btn">𝕏</a>
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">▶</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+function goToArticle(slug) { window.location.href = 'article.html?story=' + slug; }
+function loadMore() {
+  var btn = event.target;
+  btn.textContent = 'Loading…';
+  setTimeout(function() { btn.textContent = 'Load More Stories'; alert('More stories load via API on the live site.'); }, 900);
+}
+</script>
+</body>
+</html>

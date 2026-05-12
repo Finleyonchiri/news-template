@@ -1,0 +1,141 @@
+/* Subscribe page */
+.subscribe-main { max-width: var(--max-w); margin: 0 auto; padding: 0 28px 80px; }
+
+.sub-hero {
+  text-align: center;
+  padding: 72px 0 56px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.sub-eyebrow {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  display: block;
+  margin-bottom: 16px;
+}
+.sub-hero h1 {
+  font-family: var(--font-serif);
+  font-size: 3.2rem;
+  font-weight: 900;
+  line-height: 1.15;
+  color: var(--ink);
+  margin-bottom: 20px;
+  letter-spacing: -0.02em;
+}
+.sub-hero p {
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 72px;
+}
+
+.plan-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 36px 32px;
+  background: #fff;
+  position: relative;
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+.plan-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.plan-featured {
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-md);
+}
+.plan-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+.plan-badge-featured {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+.plan-name {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 900;
+  margin-bottom: 12px;
+  color: var(--ink);
+}
+.plan-price {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.plan-price span { font-size: 0.9rem; color: var(--ink-muted); font-weight: 400; }
+.plan-annual { font-size: 0.8rem; color: var(--gold-dark); font-weight: 500; margin-bottom: 24px; }
+.plan-features { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; font-size: 0.88rem; color: var(--ink-soft); }
+.plan-features li { display: flex; align-items: center; gap: 8px; }
+
+.plan-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 2px solid transparent;
+}
+.plan-btn-primary { background: var(--ink); color: #fff; }
+.plan-btn-primary:hover { background: var(--gold-dark); border-color: var(--gold-dark); }
+.plan-btn-secondary { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+.plan-btn-secondary:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+/* Testimonials */
+.sub-testimonials { text-align: center; padding: 0 0 64px; }
+.sub-testimonials h3 { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 700; margin-bottom: 32px; }
+.testimonials-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.testimonial {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 24px;
+  text-align: left;
+}
+.testimonial p { font-family: var(--font-serif); font-size: 0.98rem; font-style: italic; line-height: 1.6; color: var(--ink); margin-bottom: 12px; }
+.testimonial span { font-size: 0.76rem; color: var(--ink-muted); font-weight: 600; }
+
+/* Newsletter strip */
+.sub-newsletter { background: var(--ink); padding: 56px; border-radius: 8px; text-align: center; }
+.sub-newsletter h3 { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 700; color: #fff; margin-bottom: 24px; line-height: 1.35; }
+.nl-form { display: flex; gap: 12px; max-width: 500px; margin: 0 auto; }
+.nl-form .nl-input { flex: 1; padding: 14px 18px; border: 1px solid #444; border-radius: 4px; background: #2a2620; color: #fff; font-size: 0.92rem; font-family: var(--font-sans); outline: none; }
+.nl-form .nl-btn { padding: 14px 24px; white-space: nowrap; flex-shrink: 0; }
+
+@media (max-width: 900px) {
+  .plans-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto 72px; }
+  .testimonials-row { grid-template-columns: 1fr; }
+  .sub-hero h1 { font-size: 2.2rem; }
+}
+@media (max-width: 600px) {
+  .nl-form { flex-direction: column; }
+  .sub-newsletter { padding: 36px 20px; }
+}

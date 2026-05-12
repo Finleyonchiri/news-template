@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opinion — Tales</title>
+  <meta name="description" content="Perspectives, commentary, and analysis from our writers and guest contributors." />
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/category.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <div class="header-meta"><span id="live-date"></span><span class="dot">·</span><span>talesme.top</span></div>
+    <div class="masthead"><a href="../index.html" class="logo-link"><span class="logo-tales">Tales</span><span class="logo-tagline">by Finley Nyabuga</span></a></div>
+    <div class="header-actions">
+      <button class="btn-search" onclick="toggleSearch()" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="subscribe.html" class="btn-subscribe">Subscribe</a>
+      <button class="btn-menu" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="../index.html" class="nav-item">Home</a>
+    <a href="world.html" class="nav-item">World</a>
+    <a href="politics.html" class="nav-item">Politics</a>
+    <a href="technology.html" class="nav-item">Technology</a>
+    <a href="business.html" class="nav-item">Business</a>
+    <a href="science.html" class="nav-item">Science</a>
+    <a href="culture.html" class="nav-item">Culture</a>
+    <a href="opinion.html" class="nav-item active">Opinion</a>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" onclick="toggleMenu()">✕</button>
+    <nav class="mobile-nav">
+      <a href="../index.html">Home</a>
+      <a href="world.html">World</a>
+      <a href="politics.html">Politics</a>
+      <a href="technology.html">Technology</a>
+      <a href="business.html">Business</a>
+      <a href="science.html">Science</a>
+      <a href="culture.html">Culture</a>
+      <a href="opinion.html">Opinion</a>
+      <a href="subscribe.html">Subscribe</a>
+    </nav>
+    <div class="mobile-footer-info">talesme.top · © Finley Nyabuga</div>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search stories, topics, writers…" id="searchInput" />
+    <button onclick="doSearch()">Search</button>
+    <button onclick="toggleSearch()" class="search-close">✕</button>
+  </div>
+</header>
+
+<div class="cat-header" style="--cat-color:#a8864a;">
+  <div class="cat-header-inner">
+    <div class="cat-breadcrumb"><a href="../index.html">Home</a> <span>›</span> <span>Opinion</span></div>
+    <h1>Opinion</h1>
+    <p>Perspectives, commentary, and analysis from our writers and guest contributors.</p>
+  </div>
+</div>
+
+<main class="cat-main">
+  <section class="cat-top-story">
+    <article class="cat-lead scroll-reveal" onclick="goToArticle('op-climate')">
+      <div class="cat-lead-img" style="background:linear-gradient(135deg,#2d6a4f,#1a3a2a)"></div>
+      <div class="cat-lead-body">
+        <span class="category-badge badge-opinion">Opinion · Top Story</span>
+        <h2>The Climate Accord Is a Miracle. Now Comes the Hard Part.</h2>
+        <p>Signing a deal is the easy bit. The real test of whether Geneva 2026 matters will come in the next five years — in legislative chambers, budget decisions, and the daily choices of seven billion people who were not in the room.</p>
+        <div class="list-meta"><span>Finley Nyabuga</span><span>·</span><span>4 hours ago</span><span>·</span><span>6 min read</span></div>
+        <span class="read-more">Read Full Story →</span>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-divider"><span>Latest in Opinion</span></div>
+
+  <div class="cat-content-grid">
+    <div class="cat-articles">
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('op-africa')">
+        <div class="list-img" style="background:linear-gradient(135deg,#7d0c0c,#c0392b)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-opinion">Opinion</span>
+          <h3>Africa Doesn't Need to Be Saved. It Needs to Be Heard.</h3>
+          <p>The continent's stories are too often told through the lens of crisis, charity, and Western intervention. It's time for a different kind of journalism — and a different kind of world that demands it.</p>
+          <div class="list-meta"><span>Adaeze Nwosu</span><span>·</span><span>Yesterday</span><span>·</span><span>7 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('op-ai')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a1a2e,#0f3460)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-opinion">Opinion</span>
+          <h3>I've Been Covering Technology for Twenty Years. Nothing Has Prepared Me for This.</h3>
+          <p>Artificial intelligence is not the first technology to be described as revolutionary. But for the first time in my career, I genuinely cannot see where this one ends — and that should give all of us pause.</p>
+          <div class="list-meta"><span>Marcus Otieno</span><span>·</span><span>2 days ago</span><span>·</span><span>8 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('op-democracy')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a3a5c,#0d2340)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-opinion">Opinion</span>
+          <h3>Democracy Is Not Dying. It Is Being Stress-Tested — and Some of It Is Passing.</h3>
+          <p>The headlines obsess over autocrats and democratic backsliding. But the full picture is more complex — and in parts, more hopeful — than the doom-scrolling narrative suggests.</p>
+          <div class="list-meta"><span>Sophie Brennan</span><span>·</span><span>3 days ago</span><span>·</span><span>9 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('op-press')">
+        <div class="list-img" style="background:linear-gradient(135deg,#6b4226,#a0522d)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-opinion">Opinion</span>
+          <h3>Journalism Doesn't Need Saving From AI. It Needs Saving From Itself.</h3>
+          <p>The industry's existential crisis long predates large language models. The real threat to great journalism has always been the willingness to compromise on the things that make journalism great.</p>
+          <div class="list-meta"><span>Finley Nyabuga</span><span>·</span><span>4 days ago</span><span>·</span><span>7 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('op-youth')">
+        <div class="list-img" style="background:linear-gradient(135deg,#4a235a,#7d3c98)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-opinion">Opinion</span>
+          <h3>Gen Z Is Not Apathetic. They Are Just Done Pretending Your Institutions Work.</h3>
+          <p>Young people are disengaging from electoral politics at record rates. Before we write them off as apathetic, we might ask what they are actually seeing — and whether they are right.</p>
+          <div class="list-meta"><span>Sade Abioye</span><span>·</span><span>5 days ago</span><span>·</span><span>6 min read</span></div>
+        </div>
+      </article>
+
+      <div class="load-more-wrap">
+        <button class="load-more-btn" onclick="loadMore()">Load More Stories</button>
+      </div>
+    </div><!-- end cat-articles -->
+
+      <aside class="latest-sidebar">
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Most Read in Opinion</h4>
+          <ol class="most-read">
+            <li onclick="goToArticle('op-climate')"><span class="mr-num">01</span><span>The Climate Accord: Now the Hard Part</span></li>
+            <li onclick="goToArticle('op-africa')"><span class="mr-num">02</span><span>Africa Doesn't Need to Be Saved</span></li>
+            <li onclick="goToArticle('op-ai')"><span class="mr-num">03</span><span>Twenty Years in Tech: Nothing Like This</span></li>
+            <li onclick="goToArticle('op-democracy')"><span class="mr-num">04</span><span>Democracy: Stress-Tested, Not Dead</span></li>
+            <li onclick="goToArticle('op-press')"><span class="mr-num">05</span><span>Journalism Doesn't Need Saving From AI</span></li>
+          </ol>
+        </div>
+        <div class="sidebar-widget newsletter-widget">
+          <div class="newsletter-icon">✉</div>
+          <h4>The Tales Daily</h4>
+          <p>Smart briefings every morning. No noise, just signal.</p>
+          <input type="email" placeholder="your@email.com" class="nl-input" />
+          <button class="nl-btn" onclick="subscribeNewsletter()">Get the Briefing</button>
+        </div>
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Topics in Opinion</h4>
+          <div class="topic-tags"><span class="tag">Climate</span><span class="tag">Africa</span><span class="tag">AI</span><span class="tag">Democracy</span><span class="tag">Press Freedom</span><span class="tag">Youth</span><span class="tag">Economy</span><span class="tag">Culture</span></div>
+        </div>
+        <div class="sidebar-widget about-widget">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='30' fill='%23c8a96e'/%3E%3Ctext x='30' y='37' text-anchor='middle' font-family='serif' font-size='22' fill='white'%3EFN%3C/text%3E%3C/svg%3E" alt="Finley Nyabuga" class="about-avatar" />
+          <h4>Finley Nyabuga</h4>
+          <p>Founder &amp; Editor-in-Chief of Tales. Journalist and storyteller.</p>
+          <a href="about.html" class="about-link">About Tales →</a>
+        </div>
+      </aside>
+    </div><!-- end cat-content-grid -->
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Tales</div>
+      <p>Independent journalism for an interconnected world. Fearless, fair, and fiercely curious.</p>
+      <p class="footer-copy">© 2025 Tales · talesme.top · Founded by Finley Nyabuga</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Sections</h5>
+        <a href="world.html">World</a>
+        <a href="politics.html">Politics</a>
+        <a href="technology.html">Technology</a>
+        <a href="business.html">Business</a>
+        <a href="science.html">Science</a>
+        <a href="culture.html">Culture</a>
+        <a href="opinion.html">Opinion</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="about.html">About</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-social">
+      <h5>Follow Tales</h5>
+      <div class="social-links">
+        <a href="#" class="social-btn">𝕏</a>
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">▶</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+function goToArticle(slug) { window.location.href = 'article.html?story=' + slug; }
+function loadMore() {
+  var btn = event.target;
+  btn.textContent = 'Loading…';
+  setTimeout(function() { btn.textContent = 'Load More Stories'; alert('More stories load via API on the live site.'); }, 900);
+}
+</script>
+</body>
+</html>

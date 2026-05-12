@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World News — Tales</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/category.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <div class="header-meta"><span id="live-date"></span><span class="dot">·</span><span>talesme.top</span></div>
+    <div class="masthead"><a href="../index.html" class="logo-link"><span class="logo-tales">Tales</span><span class="logo-tagline">by Finley Nyabuga</span></a></div>
+    <div class="header-actions">
+      <button class="btn-search" onclick="toggleSearch()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+      <a href="subscribe.html" class="btn-subscribe">Subscribe</a>
+      <button class="btn-menu" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="../index.html" class="nav-item">Home</a>
+    <a href="world.html" class="nav-item active">World</a>
+    <a href="politics.html" class="nav-item">Politics</a>
+    <a href="technology.html" class="nav-item">Technology</a>
+    <a href="business.html" class="nav-item">Business</a>
+    <a href="science.html" class="nav-item">Science</a>
+    <a href="culture.html" class="nav-item">Culture</a>
+    <a href="opinion.html" class="nav-item">Opinion</a>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" onclick="toggleMenu()">✕</button>
+    <nav class="mobile-nav">
+      <a href="../index.html">Home</a>
+      <a href="world.html">World</a>
+      <a href="politics.html">Politics</a>
+      <a href="technology.html">Technology</a>
+      <a href="business.html">Business</a>
+    </nav>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search stories…" id="searchInput" />
+    <button onclick="doSearch()">Search</button>
+    <button onclick="toggleSearch()" class="search-close">✕</button>
+  </div>
+</header>
+
+<!-- CATEGORY HEADER -->
+<div class="cat-header" style="--cat-color: #1a5276;">
+  <div class="cat-header-inner">
+    <div class="cat-breadcrumb"><a href="../index.html">Home</a> <span>›</span> <span>World</span></div>
+    <h1>World</h1>
+    <p>Global events, international diplomacy, and the stories shaping our shared future.</p>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<main class="cat-main">
+  <!-- TOP STORY -->
+  <section class="cat-top-story">
+    <article class="cat-lead scroll-reveal" onclick="goToArticle('climate-summit')">
+      <div class="cat-lead-img"></div>
+      <div class="cat-lead-body">
+        <span class="category-badge badge-world">World · Top Story</span>
+        <h2>World Leaders Seal Historic Climate Pact, Pledging Net-Zero by 2040</h2>
+        <p>After three gruelling weeks of negotiations in Geneva, delegates from 197 nations have signed a landmark agreement that reshapes how humanity will power itself in the coming decades.</p>
+        <div class="list-meta"><span>Amara Osei</span><span>·</span><span>2 hours ago</span><span>·</span><span>7 min read</span></div>
+        <span class="read-more">Read Full Story →</span>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-divider"><span>Latest in World</span></div>
+
+  <div class="cat-content-grid">
+    <div class="cat-articles">
+      <!-- Story list -->
+      <article class="list-story scroll-reveal" onclick="goToArticle('ukraine')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a3a5c,#0d2340)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-world">World</span>
+          <h3>Ukraine Counteroffensive Stalls as Winter Sets In Across the Eastern Front</h3>
+          <p>Military analysts say the coming months will be critical for both sides as supply chains stretch thin.</p>
+          <div class="list-meta"><span>James Kariuki</span><span>·</span><span>Yesterday</span><span>·</span><span>5 min read</span></div>
+        </div>
+      </article>
+      <article class="list-story scroll-reveal" onclick="goToArticle('un')">
+        <div class="list-img" style="background:linear-gradient(135deg,#2c3e50,#1a252f)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-world">World</span>
+          <h3>UN Calls Emergency Session Over Escalating South China Sea Tensions</h3>
+          <p>China and the Philippines exchange sharp words as naval vessels maintain contested positions for a fourth consecutive week.</p>
+          <div class="list-meta"><span>Lin Wei</span><span>·</span><span>2 days ago</span><span>·</span><span>6 min read</span></div>
+        </div>
+      </article>
+      <article class="list-story scroll-reveal" onclick="goToArticle('refugee')">
+        <div class="list-img" style="background:linear-gradient(135deg,#7d6608,#5d4e03)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-world">World</span>
+          <h3>Refugee Crisis in Sudan Reaches New Scale as 4 Million Flee Conflict Zones</h3>
+          <p>Aid agencies warn they are overwhelmed as the world's attention turns elsewhere.</p>
+          <div class="list-meta"><span>Fatou Diallo</span><span>·</span><span>3 days ago</span><span>·</span><span>8 min read</span></div>
+        </div>
+      </article>
+      <article class="list-story scroll-reveal" onclick="goToArticle('g7')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a3a2a,#0d2318)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-world">World</span>
+          <h3>G7 Leaders Agree on New Framework for AI Governance and Global Security</h3>
+          <p>The agreement includes unprecedented data-sharing provisions and mutual enforcement clauses that could reshape international tech policy.</p>
+          <div class="list-meta"><span>Sophie Brennan</span><span>·</span><span>4 days ago</span><span>·</span><span>5 min read</span></div>
+        </div>
+      </article>
+      <article class="list-story scroll-reveal" onclick="goToArticle('india')">
+        <div class="list-img" style="background:linear-gradient(135deg,#7d1a1a,#4a0d0d)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-world">World</span>
+          <h3>India's Election Results Reshape Regional Power Balance as BJP Surges</h3>
+          <p>With results now confirmed from all 543 constituencies, analysts are recalibrating their projections for South Asian geopolitics.</p>
+          <div class="list-meta"><span>Ravi Shankar</span><span>·</span><span>5 days ago</span><span>·</span><span>9 min read</span></div>
+        </div>
+      </article>
+
+      <div class="load-more-wrap">
+        <button class="load-more-btn" onclick="loadMore()">Load More Stories</button>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="latest-sidebar">
+      <div class="sidebar-widget">
+        <h4 class="widget-title">Most Read in World</h4>
+        <ol class="most-read">
+          <li onclick="goToArticle('climate-summit')"><span class="mr-num">01</span><span>Historic Climate Pact Sealed at Global Summit</span></li>
+          <li onclick="goToArticle('ukraine')"><span class="mr-num">02</span><span>Ukraine Counteroffensive Stalls in Winter</span></li>
+          <li onclick="goToArticle('refugee')"><span class="mr-num">03</span><span>Sudan Refugee Crisis: 4 Million Flee</span></li>
+          <li onclick="goToArticle('un')"><span class="mr-num">04</span><span>UN Emergency Session on South China Sea</span></li>
+          <li onclick="goToArticle('india')"><span class="mr-num">05</span><span>India Election Reshapes Regional Balance</span></li>
+        </ol>
+      </div>
+      <div class="sidebar-widget newsletter-widget">
+        <div class="newsletter-icon">✉</div>
+        <h4>The Tales Daily</h4>
+        <p>Smart briefings every morning.</p>
+        <input type="email" placeholder="your@email.com" class="nl-input" />
+        <button class="nl-btn" onclick="subscribeNewsletter()">Subscribe Free</button>
+      </div>
+      <div class="sidebar-widget">
+        <h4 class="widget-title">Also in World</h4>
+        <div class="topic-tags">
+          <span class="tag">Ukraine</span>
+          <span class="tag">Climate</span>
+          <span class="tag">UN</span>
+          <span class="tag">China</span>
+          <span class="tag">Africa</span>
+          <span class="tag">G7</span>
+          <span class="tag">India</span>
+          <span class="tag">Trade</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Tales</div>
+      <p>Independent journalism for an interconnected world.</p>
+      <p class="footer-copy">© 2025 Tales · talesme.top · Founded by Finley Nyabuga</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Sections</h5>
+        <a href="world.html">World</a>
+        <a href="politics.html">Politics</a>
+        <a href="technology.html">Technology</a>
+        <a href="business.html">Business</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="about.html">About</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+function goToArticle(slug) { window.location.href = `article.html?story=${slug}`; }
+function loadMore() { this.event.target.textContent = 'Loading…'; setTimeout(() => { alert('More stories would load here via API.'); this.event.target.textContent = 'Load More Stories'; }, 800); }
+</script>
+</body>
+</html>

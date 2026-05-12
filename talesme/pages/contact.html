@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Tales</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .contact-main { max-width: 960px; margin: 0 auto; padding: 64px 28px 96px; }
+    .contact-hero { margin-bottom: 56px; }
+    .contact-hero h1 { font-family: var(--font-serif); font-size: 3rem; font-weight: 900; color: var(--ink); margin-bottom: 14px; letter-spacing: -0.02em; }
+    .contact-hero p { font-size: 1.05rem; color: var(--ink-soft); line-height: 1.65; max-width: 540px; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .contact-form-wrap h2, .contact-info-wrap h2 { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 900; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 2px solid var(--gold); }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 7px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 12px 16px;
+      border: 1px solid var(--line-strong);
+      border-radius: 3px; font-family: var(--font-sans);
+      font-size: 0.93rem; color: var(--ink);
+      background: #fff; outline: none;
+      transition: border-color var(--transition);
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--gold); }
+    .form-group textarea { resize: vertical; min-height: 130px; }
+    .form-submit { width: 100%; padding: 14px; background: var(--ink); color: #fff; font-size: 0.88rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-family: var(--font-sans); border: none; border-radius: 3px; cursor: pointer; transition: background var(--transition), transform var(--transition); }
+    .form-submit:hover { background: var(--gold-dark); transform: translateY(-1px); }
+    .contact-info-wrap { display: flex; flex-direction: column; gap: 28px; }
+    .info-item { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; display: flex; gap: 16px; align-items: flex-start; }
+    .info-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 2px; }
+    .info-item h4 { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 4px; }
+    .info-item p { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.55; }
+    .info-item a { color: var(--gold-dark); font-weight: 500; }
+    .info-item a:hover { color: var(--ink); }
+    .secure-tip { background: var(--gold-pale); border: 1px solid #e8d8b0; border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 20px 24px; margin-top: 8px; }
+    .secure-tip h4 { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-dark); margin-bottom: 6px; }
+    .secure-tip p { font-size: 0.85rem; color: var(--ink-soft); line-height: 1.55; }
+    .form-success { display: none; text-align: center; padding: 48px 24px; }
+    .form-success .success-icon { font-size: 3rem; margin-bottom: 16px; }
+    .form-success h3 { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 900; margin-bottom: 10px; }
+    .form-success p { font-size: 0.95rem; color: var(--ink-soft); }
+    @media (max-width: 720px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      .contact-hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <div class="header-meta"><span id="live-date"></span><span class="dot">·</span><span>talesme.top</span></div>
+    <div class="masthead"><a href="../index.html" class="logo-link"><span class="logo-tales">Tales</span><span class="logo-tagline">by Finley Nyabuga</span></a></div>
+    <div class="header-actions">
+      <button class="btn-search" onclick="toggleSearch()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+      <a href="subscribe.html" class="btn-subscribe">Subscribe</a>
+      <button class="btn-menu" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="../index.html" class="nav-item">Home</a>
+    <a href="world.html" class="nav-item">World</a>
+    <a href="politics.html" class="nav-item">Politics</a>
+    <a href="technology.html" class="nav-item">Technology</a>
+    <a href="business.html" class="nav-item">Business</a>
+    <a href="science.html" class="nav-item">Science</a>
+    <a href="culture.html" class="nav-item">Culture</a>
+    <a href="opinion.html" class="nav-item">Opinion</a>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" onclick="toggleMenu()">✕</button>
+    <nav class="mobile-nav">
+      <a href="../index.html">Home</a>
+      <a href="world.html">World</a>
+      <a href="politics.html">Politics</a>
+      <a href="technology.html">Technology</a>
+      <a href="subscribe.html">Subscribe</a>
+    </nav>
+    <div class="mobile-footer-info">talesme.top · © Finley Nyabuga</div>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search stories, topics, writers…" id="searchInput" />
+    <button onclick="doSearch()">Search</button>
+    <button onclick="toggleSearch()" class="search-close">✕</button>
+  </div>
+</header>
+
+<main class="contact-main">
+  <div class="contact-hero">
+    <h1>Get in Touch</h1>
+    <p>Whether you have a news tip, a story idea, a question about subscribing, or just want to say hello — we'd love to hear from you.</p>
+  </div>
+
+  <div class="contact-grid">
+
+    <!-- FORM -->
+    <div class="contact-form-wrap">
+      <h2>Send Us a Message</h2>
+      <div id="contactForm">
+        <div class="form-group">
+          <label for="cf-name">Your Name</label>
+          <input type="text" id="cf-name" placeholder="Jane Mwangi" />
+        </div>
+        <div class="form-group">
+          <label for="cf-email">Email Address</label>
+          <input type="email" id="cf-email" placeholder="jane@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="cf-subject">Subject</label>
+          <select id="cf-subject">
+            <option value="">Select a topic…</option>
+            <option>News Tip or Story Idea</option>
+            <option>Subscription Support</option>
+            <option>Advertising Enquiry</option>
+            <option>Press &amp; Media</option>
+            <option>Editorial Feedback</option>
+            <option>General Question</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="cf-msg">Message</label>
+          <textarea id="cf-msg" placeholder="Tell us what's on your mind…"></textarea>
+        </div>
+        <button class="form-submit" onclick="submitForm()">Send Message →</button>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <div class="success-icon">✉️</div>
+        <h3>Message Sent!</h3>
+        <p>Thanks for reaching out. Our team will get back to you within 1–2 business days.</p>
+      </div>
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-info-wrap">
+      <h2>Other Ways to Reach Us</h2>
+
+      <div class="info-item">
+        <div class="info-icon">✉</div>
+        <div>
+          <h4>Editorial</h4>
+          <p>For story pitches, corrections, and editorial matters.<br/><a href="mailto:editorial@talesme.top">editorial@talesme.top</a></p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">🔐</div>
+        <div>
+          <h4>Subscriptions &amp; Support</h4>
+          <p>Account help, billing, and subscription questions.<br/><a href="mailto:support@talesme.top">support@talesme.top</a></p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">📢</div>
+        <div>
+          <h4>Advertising &amp; Partnerships</h4>
+          <p>Brand partnerships and advertising opportunities.<br/><a href="mailto:ads@talesme.top">ads@talesme.top</a></p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div>
+          <h4>Headquarters</h4>
+          <p>Nairobi, Kenya<br/>talesme.top</p>
+        </div>
+      </div>
+
+      <div class="secure-tip">
+        <h4>🛡 Submit a Secure Tip</h4>
+        <p>Have sensitive information about matters of public interest? We accept anonymous tips. Use a secure, encrypted channel and never send sensitive material over standard email. Contact us first for secure submission instructions.</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Tales</div>
+      <p>Independent journalism for an interconnected world. Fearless, fair, and fiercely curious.</p>
+      <p class="footer-copy">© 2025 Tales · talesme.top · Founded by Finley Nyabuga</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Sections</h5>
+        <a href="world.html">World</a>
+        <a href="politics.html">Politics</a>
+        <a href="technology.html">Technology</a>
+        <a href="business.html">Business</a>
+        <a href="science.html">Science</a>
+        <a href="culture.html">Culture</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="about.html">About</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-social">
+      <h5>Follow Tales</h5>
+      <div class="social-links">
+        <a href="#" class="social-btn">𝕏</a>
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">▶</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+function submitForm() {
+  const name = document.getElementById('cf-name').value.trim();
+  const email = document.getElementById('cf-email').value.trim();
+  const subject = document.getElementById('cf-subject').value;
+  const msg = document.getElementById('cf-msg').value.trim();
+  if (!name || !email || !subject || !msg) {
+    alert('Please fill in all fields before sending.');
+    return;
+  }
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+}
+</script>
+</body>
+</html>

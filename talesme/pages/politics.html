@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politics — Tales</title>
+  <meta name="description" content="Elections, governance, policy, and the power struggles shaping nations and our world." />
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/category.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <div class="header-meta"><span id="live-date"></span><span class="dot">·</span><span>talesme.top</span></div>
+    <div class="masthead"><a href="../index.html" class="logo-link"><span class="logo-tales">Tales</span><span class="logo-tagline">by Finley Nyabuga</span></a></div>
+    <div class="header-actions">
+      <button class="btn-search" onclick="toggleSearch()" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="subscribe.html" class="btn-subscribe">Subscribe</a>
+      <button class="btn-menu" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="../index.html" class="nav-item">Home</a>
+    <a href="world.html" class="nav-item">World</a>
+    <a href="politics.html" class="nav-item active">Politics</a>
+    <a href="technology.html" class="nav-item">Technology</a>
+    <a href="business.html" class="nav-item">Business</a>
+    <a href="science.html" class="nav-item">Science</a>
+    <a href="culture.html" class="nav-item">Culture</a>
+    <a href="opinion.html" class="nav-item">Opinion</a>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="overlay-close" onclick="toggleMenu()">✕</button>
+    <nav class="mobile-nav">
+      <a href="../index.html">Home</a>
+      <a href="world.html">World</a>
+      <a href="politics.html">Politics</a>
+      <a href="technology.html">Technology</a>
+      <a href="business.html">Business</a>
+      <a href="science.html">Science</a>
+      <a href="culture.html">Culture</a>
+      <a href="opinion.html">Opinion</a>
+      <a href="subscribe.html">Subscribe</a>
+    </nav>
+    <div class="mobile-footer-info">talesme.top · © Finley Nyabuga</div>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search stories, topics, writers…" id="searchInput" />
+    <button onclick="doSearch()">Search</button>
+    <button onclick="toggleSearch()" class="search-close">✕</button>
+  </div>
+</header>
+
+<div class="cat-header" style="--cat-color:#c0492d;">
+  <div class="cat-header-inner">
+    <div class="cat-breadcrumb"><a href="../index.html">Home</a> <span>›</span> <span>Politics</span></div>
+    <h1>Politics</h1>
+    <p>Elections, governance, policy, and the power struggles shaping nations and our world.</p>
+  </div>
+</div>
+
+<main class="cat-main">
+  <section class="cat-top-story">
+    <article class="cat-lead scroll-reveal" onclick="goToArticle('ai-regulation')">
+      <div class="cat-lead-img" style="background:linear-gradient(135deg,#c0392b,#8e1a10)"></div>
+      <div class="cat-lead-body">
+        <span class="category-badge badge-politics">Politics · Top Story</span>
+        <h2>The Global Race to Regulate Artificial Intelligence Has Become a Geopolitical Flashpoint</h2>
+        <p>What began as a technical policy debate has evolved into a full-scale contest between the United States, the European Union, and China over who will set the rules governing the most consequential technology in human history.</p>
+        <div class="list-meta"><span>Sophie Brennan</span><span>·</span><span>1 hour ago</span><span>·</span><span>10 min read</span></div>
+        <span class="read-more">Read Full Story →</span>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-divider"><span>Latest in Politics</span></div>
+
+  <div class="cat-content-grid">
+    <div class="cat-articles">
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('india')">
+        <div class="list-img" style="background:linear-gradient(135deg,#7d1a1a,#4a0d0d)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-politics">Politics</span>
+          <h3>India's Election Results Reshape Regional Power Balance as BJP Secures Historic Mandate</h3>
+          <p>With results confirmed from all 543 constituencies, analysts are recalibrating their assessments of South Asian geopolitics following the ruling party's commanding performance.</p>
+          <div class="list-meta"><span>Ravi Shankar</span><span>·</span><span>Yesterday</span><span>·</span><span>9 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('g7')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a3a2a,#0d2318)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-politics">Politics</span>
+          <h3>G7 Leaders Agree on New Framework for AI Governance and Collective Security</h3>
+          <p>The agreement reached at the summit in Rome includes unprecedented data-sharing provisions and mutual enforcement clauses — but critics say it still lacks meaningful teeth.</p>
+          <div class="list-meta"><span>Amara Osei</span><span>·</span><span>2 days ago</span><span>·</span><span>6 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('trump')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a2a5c,#0d1a40)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-politics">Politics</span>
+          <h3>US Senate Showdown Looms Over Climate Accord Ratification</h3>
+          <p>At least fourteen Republican senators have signalled opposition to the Geneva Climate Accord, setting up what could be the most consequential ratification battle since the Treaty of Versailles.</p>
+          <div class="list-meta"><span>James Kariuki</span><span>·</span><span>3 days ago</span><span>·</span><span>7 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('africa-union')">
+        <div class="list-img" style="background:linear-gradient(135deg,#1a4a2c,#0d3320)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-politics">Politics</span>
+          <h3>African Union Announces Major Reform Package to Boost Economic Integration</h3>
+          <p>The AU's most ambitious structural overhaul in two decades aims to accelerate the African Continental Free Trade Area and give the bloc greater collective bargaining power in global negotiations.</p>
+          <div class="list-meta"><span>Wanjiru Mwangi</span><span>·</span><span>4 days ago</span><span>·</span><span>6 min read</span></div>
+        </div>
+      </article>
+
+      <article class="list-story scroll-reveal" onclick="goToArticle('nato')">
+        <div class="list-img" style="background:linear-gradient(135deg,#0d2340,#1a3a5c)"></div>
+        <div class="list-body">
+          <span class="category-badge badge-politics">Politics</span>
+          <h3>NATO Expands Partnership Framework as Alliance Faces New Security Pressures</h3>
+          <p>The military alliance is reconfiguring its partnership structure to address threats that extend well beyond its traditional Euro-Atlantic focus, including cyber warfare, space, and AI-enabled conflict.</p>
+          <div class="list-meta"><span>Sophie Brennan</span><span>·</span><span>5 days ago</span><span>·</span><span>7 min read</span></div>
+        </div>
+      </article>
+
+      <div class="load-more-wrap">
+        <button class="load-more-btn" onclick="loadMore()">Load More Stories</button>
+      </div>
+    </div><!-- end cat-articles -->
+
+      <aside class="latest-sidebar">
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Most Read in Politics</h4>
+          <ol class="most-read">
+            <li onclick="goToArticle('ai-regulation')"><span class="mr-num">01</span><span>The AI Regulation Geopolitical Battle</span></li>
+            <li onclick="goToArticle('india')"><span class="mr-num">02</span><span>India Election: BJP's Historic Mandate</span></li>
+            <li onclick="goToArticle('g7')"><span class="mr-num">03</span><span>G7 AI and Security Framework</span></li>
+            <li onclick="goToArticle('africa-union')"><span class="mr-num">04</span><span>African Union Reform Package</span></li>
+            <li onclick="goToArticle('nato')"><span class="mr-num">05</span><span>NATO Expands Partnership Framework</span></li>
+          </ol>
+        </div>
+        <div class="sidebar-widget newsletter-widget">
+          <div class="newsletter-icon">✉</div>
+          <h4>The Tales Daily</h4>
+          <p>Smart briefings every morning. No noise, just signal.</p>
+          <input type="email" placeholder="your@email.com" class="nl-input" />
+          <button class="nl-btn" onclick="subscribeNewsletter()">Get the Briefing</button>
+        </div>
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Topics in Politics</h4>
+          <div class="topic-tags"><span class="tag">AI Policy</span><span class="tag">India</span><span class="tag">G7</span><span class="tag">US Politics</span><span class="tag">African Union</span><span class="tag">NATO</span><span class="tag">Elections</span><span class="tag">Climate Politics</span></div>
+        </div>
+        <div class="sidebar-widget about-widget">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='30' fill='%23c8a96e'/%3E%3Ctext x='30' y='37' text-anchor='middle' font-family='serif' font-size='22' fill='white'%3EFN%3C/text%3E%3C/svg%3E" alt="Finley Nyabuga" class="about-avatar" />
+          <h4>Finley Nyabuga</h4>
+          <p>Founder &amp; Editor-in-Chief of Tales. Journalist and storyteller.</p>
+          <a href="about.html" class="about-link">About Tales →</a>
+        </div>
+      </aside>
+    </div><!-- end cat-content-grid -->
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Tales</div>
+      <p>Independent journalism for an interconnected world. Fearless, fair, and fiercely curious.</p>
+      <p class="footer-copy">© 2025 Tales · talesme.top · Founded by Finley Nyabuga</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Sections</h5>
+        <a href="world.html">World</a>
+        <a href="politics.html">Politics</a>
+        <a href="technology.html">Technology</a>
+        <a href="business.html">Business</a>
+        <a href="science.html">Science</a>
+        <a href="culture.html">Culture</a>
+        <a href="opinion.html">Opinion</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="about.html">About</a>
+        <a href="subscribe.html">Subscribe</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-social">
+      <h5>Follow Tales</h5>
+      <div class="social-links">
+        <a href="#" class="social-btn">𝕏</a>
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">▶</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+function goToArticle(slug) { window.location.href = 'article.html?story=' + slug; }
+function loadMore() {
+  var btn = event.target;
+  btn.textContent = 'Loading…';
+  setTimeout(function() { btn.textContent = 'Load More Stories'; alert('More stories load via API on the live site.'); }, 900);
+}
+</script>
+</body>
+</html>

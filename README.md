@@ -8,7 +8,7 @@ A fully responsive, editorial-style news website front-end.
 ## Project Structure
 
 ```
-talesme/
+.
 ├── index.html              ← Homepage
 ├── images/
 │   └── favicon.svg         ← Site logo / favicon
